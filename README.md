@@ -13,7 +13,7 @@ The repository has the following components to compile and run the model:
 3. The associated `*.DCU` files – note that the source codes for spatial.dcu was lost and the dcu is required for compiling.
 4. The archived batch file (`cassava/m.bat`) is a Borland Delphi 3 (`dcc32`) compile command originally pointing at `wxdatafill` (not included in this repository) and a local `c:/Models/SharedCode` path; to compile `cassava.pas`, update both the target unit name (`cassava`) and the Delphi/unit search paths for your system.
 5. The configuration file (cassava.ini) has all of the Boolean variables to run the various combinations of species in the model and the initial conditions (see additional notes in the file).
-6. The run (r) file is in `rAfrica1980-2010windowscoarse.bat` with calls to specific locations (i.e., 1 or thousands of locations). An example call to one location is the following: `cassava cassava.ini 01 01 1980 12 31 1985 365 C:\models\wx\AgMERRA_wx_africa_coarse_1980-2010_windows\agmerra_0001_217_DZA_NF.txt`
+6. In the original workflow, batch runs were driven by an external script (`rAfrica1980-2010windowscoarse.bat`, **not distributed in this repository**) with calls to specific locations (i.e., 1 or thousands of locations). An example call to one location is the following: `cassava cassava.ini 01 01 1980 12 31 1985 365 C:\models\wx\AgMERRA_wx_africa_coarse_1980-2010_windows\agmerra_0001_217_DZA_NF.txt`
 
 The sub components of the location call line are:
 
@@ -32,7 +32,7 @@ Output line:
 
 `CasGIS 15Aug25 8:07:28-PM C:\models\wx\agmerra_0011_332_BEN_ikpinle.txt 2.6250 7.1250 150 151 12 30 1991 3622 0.000 3.250 0.000 0.000 0.000 1.00  1.00 1.00 0.001 0.000 0.249 0.010 0.249 0.010 0.0682 0.0059 0.0000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.0000.000`
 
-The `Summary.txt` file is used for statistical analyses and the means, std and coefficient of variation are computed for each location across `Cassava_15Aug25_00002`, ... , `Cassava_15Aug25_00010` and are used for GIS mapping. Once the run for one location is completed, the program re-initializes and goes to the next location in the `rAfrica1980-2010windowscoarse.bat` file for the next location to run. When all runs are completed, the program terminates.
+The `Summary.txt` file is used for statistical analyses and the means, std and coefficient of variation are computed for each location across `Cassava_15Aug25_00002`, ... , `Cassava_15Aug25_00010` and are used for GIS mapping. Once the run for one location is completed, the program re-initializes and goes to the next location in the user's batch run script (e.g., `rAfrica1980-2010windowscoarse.bat`, not distributed in this repository) for the next location to run. When all runs are completed, the program terminates.
 
 Then the analysis can begin.
 
