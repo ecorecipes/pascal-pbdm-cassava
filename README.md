@@ -11,7 +11,7 @@ The repository has the following components to compile and run the model:
 1. Delphi Pascal 3  `*.pas` files.
 2. `modutils.pas` contains utilities (functions) called by the program (e.g., different version of distributed maturation time dynamics models).
 3. The associated `*.DCU` files – note that the source codes for spatial.dcu was lost and the dcu is required for compiling.
-4. The bat file to compile (`m.bat`) requires path corrections for your system.
+4. The archived batch file (`cassava/m.bat`) is a Borland Delphi 3 (`dcc32`) compile command originally pointing at `wxdatafill` (not included in this repository) and a local `c:/Models/SharedCode` path; to compile `cassava.pas`, update both the target unit name (`cassava`) and the Delphi/unit search paths for your system.
 5. The configuration file (cassava.ini) has all of the Boolean variables to run the various combinations of species in the model and the initial conditions (see additional notes in the file).
 6. The run (r) file is in `rAfrica1980-2010windowscoarse.bat` with calls to specific locations (i.e., 1 or thousands of locations). An example call to one location is the following: `cassava cassava.ini 01 01 1980 12 31 1985 365 C:\models\wx\AgMERRA_wx_africa_coarse_1980-2010_windows\agmerra_0001_217_DZA_NF.txt`
 
